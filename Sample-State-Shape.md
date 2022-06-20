@@ -32,14 +32,14 @@
              postId: 1
           }
       }
-    },
-    reblogs: {
+      reblogs: {
           1: {
              id: 1, 
              userId: 2,
              postId: 1,
              caption: "",
           }
+       }
     },
     ui: {
       loading: true/false,
