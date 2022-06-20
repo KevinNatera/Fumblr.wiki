@@ -1,6 +1,6 @@
 
     entities: {
-      post: {
+      posts: {
         1: {
           id: 1,
           title: "First Post"
@@ -32,6 +32,14 @@
              postId: 1
           }
       }
+    },
+    reblogs: {
+          1: {
+             id: 1, 
+             userId: 2,
+             postId: 1,
+             caption: "",
+          }
     },
     ui: {
       loading: true/false,
