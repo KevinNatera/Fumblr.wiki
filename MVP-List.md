@@ -1,27 +1,38 @@
-## 1. User Authentication
+## 1. Host Project on Heroku - 1 day
 
-Users will be able to create accounts and perform standard login operations.
+* Project will be on Heroku and have a link to the live site
 
-## 2. Posts
+## 2. README - 1 day
 
-Users will have the ability to create posts of any type on their profiles.
+* Informative readme detailing how to utilize the app
 
-## 3. Likes
+## 3. User Authentication - 2 days
 
-A user will be able to like a post as well as see all the posts they have liked.
+* Users will be able to create accounts
+* Login to see their profile
+* Logout
 
-## 4. Comments 
+## 4. Profile View - 2 days
 
-A user will be able to comment on a post. Posts will show every comment made on them as well as the corresponding user.
+* Users will be able to see all of their posts on their profile page
+* Posts can be edited or deleted
 
-# Bonus 
+## 5. Posts - 2 days
 
-## 5. Reblogs
+* Users will be able to make a variety of different types of posts:
+* plain text 
+* images
+* gifs
+* video uploads
 
-A user will be able to reblog (share) a post on their profile, and a post will have all reblog captions visible in the reblog tab.
+## 6. Likes - 1 day
 
-## 6. Messaging
+* Users will be able to like any post they have access to
+* Users can see all of their liked posts
 
-Users will be able to freely exchange messages between one another.
+## 7. Comments - 1 day
+
+* Users will be able to comment on any post they have access to
+* Posts will display all of the comments made on them as well as the corresponding user
 
 
