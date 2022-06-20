@@ -1,5 +1,7 @@
 Welcome to the Fumblr wiki!
 
+# [Visit Fumblr](https://github.com/KevinNatera/Fumblr)
+
 [MVP List](https://github.com/KevinNatera/Fumblr/wiki/MVP-List) <br>
 
 [Database Schema](https://github.com/KevinNatera/Fumblr/wiki/Database-Schema) <br>
