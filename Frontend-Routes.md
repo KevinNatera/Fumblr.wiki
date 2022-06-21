@@ -1,8 +1,15 @@
 * `/`
-  * `Dashboard`
+  * `DashboardContainer`
+* `/explore`
+  * `DashboardContainer`
 * `/signin`
-  * `SigninForm`
+  * `SigninContainer`
+* `/login`
+  * `LoginContainer`
 * `/blog/username`
   * `UserShowContainer`
 * `/likes`
   * `LikeIndex`
+* `/settings`
+  * `SettingsContainer`
+
