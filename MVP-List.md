@@ -13,7 +13,7 @@
 * Users will be able to see all of their posts on their profile page
 * Posts can be edited or deleted
 
-## 4. Posts - 2 days
+## 4. Posts - 3 days
 
 * Users will be able to make a variety of different types of posts:
 * plain text 
@@ -26,7 +26,7 @@
 * Users will be able to like any post they have access to
 * Users can see all of their liked posts
 
-## 6. Comments - 1 day
+## 6. Comments - 3 days
 
 * Users will be able to comment on any post they have access to
 * Posts will display all of the comments made on them as well as the corresponding user
